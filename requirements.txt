@@ -1,4 +1,4 @@
-numpy>=1.24
+numpy>=2.5.5
 aiohttp>=3.9
 # time zones for schedules; Linux and macOS have them built in
 tzdata; sys_platform == "win32"
